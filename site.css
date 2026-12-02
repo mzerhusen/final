@@ -43,8 +43,9 @@ nav a:hover {
 }
 
 main {
-   padding: 1rem ;
-   background-color: white ;
+   padding: 1rem;
+   background-color: white;
+   font-size: 1.25rem;
 }
 
 footer {
@@ -87,4 +88,23 @@ h3{
   max-width: 200px;
   align-items: center;
   margin: 0 auto 2rem auto;
+}
+
+.strat {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+}
+
+.strat img{
+  max-width: 100%;
+  margin-bottom: 2rem;
+}
+
+.strat-info {
+  grid-column: span 2;
+}
+
+#dimensions {
+  grid-column: span 2;
 }
