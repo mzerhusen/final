@@ -133,13 +133,38 @@ footer {
    display: grid;
    grid-template-columns: 1fr 1fr 1fr;
    font-size: 1rem;
-   text-align: center;
+   text-align: left;
    padding: 1rem;
    border-top: 2px solid black;
-   background-color: aliceblue; /*placeholder, match the header*/
+   background-color: rgb(136, 136, 212);
+   gap: 2rem;
+   text-align: center;
+}
+
+.footer-text {
+  text-align: center;
+}
+
+footer a {
+  text-decoration: none;
+  color: black;
+  background-color: rgb(93, 191, 239);
+  padding: .75rem;
+  border: 1px solid black;
+  border-radius: 1rem;
+  min-width: 400px;
 }
 
 .footer-local {
-  display: flex;
+  display: grid;
   flex-direction: column;
 }
+
+footer ul {
+  list-style: none;
+}
+
+footer li {
+  padding: 1rem;
+}
+
