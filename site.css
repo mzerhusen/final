@@ -1,6 +1,7 @@
 .wrapper {
    margin: 0 auto;
    max-width: 64rem;
+   font-family: sans-serif;
 } 
 
 header {
@@ -8,11 +9,20 @@ header {
   justify-content: space-around;
   align-items: center;
   padding: 1rem;
-  background-color: aliceblue /*placeholder*/;  
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4),rgba(0,0,0,.4)), 
+  url(images/goalkeeper-pano2.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-height: 200px;
 }
 
+
 header h1 {
-  font-size: 2rem;
+  font-size: 3rem;
+  text-align: left;
+  text-justify: center;
+  color: white;
 }
 
 nav {
@@ -26,31 +36,36 @@ nav ul {
 }
 
 nav li {
-
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.2rem;
+  
 }
 
 nav a {
   display: block;
-  color: black;
+  color: white;
   text-decoration: none;
   text-transform: uppercase;
-  padding: .25rem;
+  padding: 1.5rem;
 }
 
 nav a:hover {
-  background-color: black;
+  background-image: linear-gradient(rgba(0,0,0,.04),rgba(0,0,0,.04)),
+  url(images/soccer-ball2.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
   color: white;
+  text-shadow: 2px 1px black;
+  
 }
 
 main {
    padding: 1rem;
    background-color: white;
    font-size: 1.25rem;
-}
-
-footer {
-   clear: both;
-   text-align: center;
 }
 
 h2 {
@@ -64,6 +79,11 @@ h3{
   font-size: 2rem;
   border-bottom: 1px solid black;
   margin-bottom: .5rem;
+}
+
+p {
+  text-align: justify;
+  width: 100%;
 }
 
 .player {
@@ -107,4 +127,19 @@ h3{
 
 #dimensions {
   grid-column: span 2;
+}
+
+footer {
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   font-size: 1rem;
+   text-align: center;
+   padding: 1rem;
+   border-top: 2px solid black;
+   background-color: aliceblue; /*placeholder, match the header*/
+}
+
+.footer-local {
+  display: flex;
+  flex-direction: column;
 }
