@@ -129,6 +129,11 @@ p {
   grid-column: span 2;
 }
 
+.goal {
+  background-color: rgb(205, 245, 60);
+  padding: 1rem; 
+}
+
 footer {
    display: grid;
    grid-template-columns: 1fr 1fr 1fr;
