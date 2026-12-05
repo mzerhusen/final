@@ -84,6 +84,10 @@ p {
   width: 100%;
 }
 
+.intro {
+  text-align: center;
+}
+
 .player {
   display: grid;
   grid-template-columns: 1fr 5fr;
@@ -130,6 +134,7 @@ p {
 .goal {
   background-color: rgb(205, 245, 60);
   padding: 1rem;
+  margin-bottom: 1rem;
 }
 
 footer {
@@ -189,6 +194,9 @@ footer li {
 
   h2 {
     text-align: center;
+  }
+
+  .intro {
     color: red;
   }
 
@@ -206,7 +214,7 @@ footer li {
     justify-items: center;
   }
 
-  h2 {
+  .intro {
     color: blue;
   }
 
